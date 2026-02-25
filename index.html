@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Replanejar CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://esm.sh/reactflow@11.10.1/dist/style.css" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                DEFAULT: '#18181b', // Zinc 900 (Black)
+                hover: '#27272a',   // Zinc 800
+                light: '#f4f4f5',   // Zinc 100
+                ring: '#a1a1aa',    // Zinc 400
+              },
+              brand: {
+                orange: '#f97316',
+                purple: '#8b5cf6',
+                gradientStart: '#ec4899', // Pink/Rose
+                gradientEnd: '#f97316',   // Orange
+              },
+              slate: {
+                50: '#fafafa',  // Zinc 50
+                100: '#f4f4f5', // Zinc 100
+                200: '#e4e4e7', // Zinc 200
+                300: '#d4d4d8', // Zinc 300
+                400: '#a1a1aa', // Zinc 400
+                500: '#71717a', // Zinc 500
+                600: '#52525b', // Zinc 600
+                700: '#3f3f46', // Zinc 700
+                800: '#27272a', // Zinc 800
+                900: '#18181b', // Zinc 900
+              }
+            },
+            boxShadow: {
+              'sm': '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+              'DEFAULT': '0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05)',
+              'soft': '0 2px 10px rgba(0, 0, 0, 0.03)',
+              'glow': '0 0 20px rgba(139, 92, 246, 0.15)',
+            },
+            backgroundImage: {
+              'hero-glow': 'conic-gradient(from 90deg at 50% 50%, #000000 0%, #1a1a1a 50%, #000000 100%)',
+              'pingback-gradient': 'linear-gradient(to right, #ec4899, #8b5cf6, #f97316)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #fafafa; /* Zinc 50 */
+        color: #18181b; /* Zinc 900 */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #e4e4e7; 
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a1a1aa; 
+      }
+      
+      /* Smooth gradients for text */
+      .text-gradient {
+        background: linear-gradient(to right, #ec4899, #f97316);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* React Flow Customization */
+      .react-flow__edge-path {
+        stroke: #a1a1aa;
+        stroke-width: 1.5;
+      }
+      .react-flow__handle {
+        background: #fff;
+        width: 10px;
+        height: 10px;
+        border: 2px solid #52525b;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@tanstack/react-table": "https://esm.sh/@tanstack/react-table@^8.11.7",
+    "@dnd-kit/core": "https://esm.sh/@dnd-kit/core@6.1.0?external=react,react-dom",
+    "@dnd-kit/sortable": "https://esm.sh/@dnd-kit/sortable@8.0.0?external=react,react-dom,@dnd-kit/core",
+    "@dnd-kit/utilities": "https://esm.sh/@dnd-kit/utilities@3.2.2?external=react,react-dom",
+    "reactflow": "https://esm.sh/reactflow@11.10.1?external=react,react-dom"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
